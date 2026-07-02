@@ -1,0 +1,9 @@
+version: '1.0'
+name: template-subdir-escape
+source:
+  subdir: "../outside"
+variables:
+  enabled: true
+  delimiter: "%"
+  filePatterns:
+    mode: all
